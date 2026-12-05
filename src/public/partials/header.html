@@ -1,0 +1,58 @@
+<nav class="navbar">
+    <div class="logo">
+        WDD330 OtakuAnime
+    </div>
+
+    <button class="menu-toggle" id="menu-toggle">
+    ☰
+    </button>
+
+    <ul class="nav-links" id="nav-links">
+    <li><a href="/">Home</a></li>
+    <li class="search-menu" id="searchToggle">
+            <a href="#">Search Anime</a>
+
+        <div class="search-dropdown hidden" id="searchDropdown">
+            <input
+            type="text"
+            id="searchInput"
+            placeholder="Search..."
+            />
+
+            <div class="search-options">
+            <label>                        
+                Genres
+                <input type="radio" name="searchType" value="genres" checked>
+            </label>
+
+            <label>                        
+                Category
+                <input type="radio" name="searchType" value="category">
+            </label>
+
+            <label>                        
+                Anime Name
+                <input type="radio" name="searchType" value="anime">
+            </label>
+
+            <label>                        
+                Avarage Rating
+                <input type="radio" name="searchType" value="averageRating">                
+            </label>
+
+            <label>                        
+                Age Rating
+                <input type="radio" name="searchType" value="ageRating">                
+            </label>
+
+            <label>
+                Anime status
+                <input type="radio" name="searchType" value="status">                        
+            </label>
+            </div>
+            <button id="searchBtn">Search</button>
+        </div>
+    </li>
+    <li><a href="./find-scene/index.html">Find Scene</a></li>
+    </ul>
+    </nav>

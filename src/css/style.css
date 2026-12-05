@@ -1,0 +1,359 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Página */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #121212;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Encabezado */
+header {
+  text-align: center;
+  padding: 2rem;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+/* Buscador */
+.search-container {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+
+.search-container input {
+  width: 300px;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+}
+
+.search-container button {
+  padding: 12px 20px;
+  background: #ff6b00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.search-container button:hover {
+  background: #ff8500;
+}
+
+/* Grid de animes */
+.anime-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+/* Card */
+.anime-card {
+  width: 250px;
+  background: #1d1d1d;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,.4);
+
+  transition: transform .3s ease,
+              box-shadow .3s ease;
+  & a{
+    text-decoration: none;
+    color: white;
+  }
+    
+}
+
+.anime-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,.6);
+}
+
+/* Imagen */
+.anime-card img {
+
+  object-fit: cover;
+  display: block;
+  & img {
+    width: 100%;
+    height: 100%;
+
+  }
+}
+
+/* Título */
+.anime-card h2 {
+  padding: 1rem;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.anime-info {
+  padding: 1rem;
+}
+
+.anime-info h2 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+  text-align: center;
+  min-height: 50px;
+}
+
+
+
+.anime-details {
+  display: flex;
+  justify-content: space-between;
+  gap: .4rem;
+}
+
+.anime-details p {
+  background: #2d2d2d;
+  padding: .4rem .6rem;
+  border-radius: 6px;
+  font-size: .8rem;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+  background: linear-gradient(
+    90deg,
+    #ff7b00,
+    #ff9500,
+    #ffb300
+  );
+
+  padding: 1rem 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  box-shadow: 0 3px 10px rgba(255, 123, 0, 0.4);
+}
+
+.logo {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+
+  font-weight: 600;
+  padding: .5rem 1rem;
+
+  border-radius: 8px;
+
+  transition: all .3s ease;
+}
+
+/* Hover */
+
+.nav-links a:hover {
+  background: rgba(0, 0, 0, 0.25);
+  transform: translateY(-2px);
+}
+
+.nav-links a:hover {
+  background: white;
+  color: #ff7b00;
+
+  box-shadow:
+    0 0 10px #fff,
+    0 0 20px #ffb300;
+
+  transform: translateY(-3px);
+}
+
+/* Active */
+
+.nav-links a:active {
+  transform: scale(0.97);
+}
+
+/* Botón móvil */
+
+.menu-toggle {
+  display: none;
+  
+  background: transparent;
+  border: none;
+
+  font-size: 2rem;
+  color: white;
+
+  cursor: pointer;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 3rem;
+  list-style: none;
+  background: orange;
+  padding: 1rem;
+  margin: 0;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.search-menu {
+  position: relative;
+}
+
+.search-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  width: 250px;
+  background: #333;
+  padding: 1rem;
+  border: 2px solid #000;
+  z-index: 100;
+
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.search-dropdown input[type="text"] {
+  padding: 0.5rem;
+  border-radius: 6px;
+  border: none;
+}
+
+.search-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.search-options label {
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#searchBtn {
+  padding: 0.5rem;
+  background: orange;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.hidden{
+  display: none;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 3rem 0;
+}
+
+.pagination-btn {
+  min-width: 130px;
+  padding: 0.9rem 1.5rem;
+
+  background: linear-gradient(
+    135deg,
+    #ff8c00,
+    #ffa500
+  );
+
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+
+  border: none;
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 12px rgba(255, 140, 0, 0.4);
+
+  transition: all 0.3s ease;
+}
+
+.pagination-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(255, 140, 0, 0.6);
+}
+
+.pagination-btn:active {
+  transform: translateY(0);
+}
+
+.pagination-btn:disabled {
+  background: #555;
+  box-shadow: none;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100px;
+    left: 0;
+
+    width: 100%;
+
+    flex-direction: column;
+    align-items: center;
+
+    background: #1a1a1a;
+
+    padding: 1rem 0;
+
+    display: none;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-links li {
+    padding: .8rem 0;
+  }
+
+}
