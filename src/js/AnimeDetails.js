@@ -10,10 +10,13 @@ export default class AnimeDetails {
 
     async init() {
         const anime = await this.dataSource.getAnimeById(this.id);
+        console.log("Anime:", anime);
 
         const genres = await this.dataSource.getAnimeGenres(this.id);
+        console.log("Genres:", genres);
 
         const characters = await this.dataSource.getAnimeCharacters(this.id);
+        console.log("Characters:", characters);
         
         this.renderAnime(anime, genres, characters);
     }
