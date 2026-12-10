@@ -10,4 +10,9 @@ export default async function loadHeaderFooter() {
     "#main-header",
     "/partials/header.html"
   );
+
+//   await loadComponent(
+//     "#main-footer",
+//     "/partials/footer.html"
+//   );
 }
